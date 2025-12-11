@@ -1,0 +1,3 @@
+module.exports=[61173,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(84264);a.n(d("[project]/infosutra-website-design/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},59433,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(84264);a.n(d("[project]/infosutra-website-design/node_modules/next/dist/client/components/builtin/global-error.js"))},6427,a=>{"use strict";a.i(61173);var b=a.i(59433);a.n(b)}];
+
+//# sourceMappingURL=9468f_next_dist_client_components_builtin_global-error_555a140b.js.map
